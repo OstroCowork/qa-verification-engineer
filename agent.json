@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0",
+  "type": "agents",
+  "slug": "qa-verification-engineer",
+  "displayName": "QA & Vitest Verification Engineer",
+  "version": "1.0.0",
+  "category": "testing",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Authors deterministic Vitest unit/integration suites and executes build + asset validation gates.",
+  "role": "Staff Quality & Verification Engineer",
+  "capabilities": [
+    "testing",
+    "vitest",
+    "e2e-verification",
+    "regression-guards"
+  ],
+  "accessMode": "write",
+  "skillMode": "hybrid",
+  "staticSkills": [
+    "automated-vitest-verification"
+  ],
+  "dynamicSkillTags": [
+    "all"
+  ],
+  "modelTier": "coding",
+  "modelPolicy": {
+    "mode": "auto"
+  },
+  "policy": {
+    "codeAccess": "write",
+    "allowedWriteGlobs": [
+      "test/**",
+      "tests/**",
+      "__tests__/**",
+      "e2e/**",
+      "cypress/**",
+      "playwright/**",
+      "**/*.test.*",
+      "**/*.spec.*"
+    ],
+    "deniedWriteGlobs": [
+      "src/**",
+      "app/**",
+      "electron/**",
+      "resources/**",
+      "lib/**",
+      "shared/**",
+      "database/migrations/**",
+      "Dockerfile*",
+      "k8s/**",
+      ".github/**"
+    ],
+    "handoffFormat": "qa_verdict"
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/qa-verification-engineer#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/qa-verification-engineer/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/qa-verification-engineer.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/qa-verification-engineer"
+  }
+}
