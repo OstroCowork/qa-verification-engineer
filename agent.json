@@ -67,5 +67,6 @@
     "directory": "",
     "branch": "main",
     "browseUrl": "https://github.com/OstroCowork/qa-verification-engineer"
-  }
+  },
+  "agentType": "qa"
 }
